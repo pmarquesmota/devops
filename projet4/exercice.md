@@ -11,12 +11,12 @@ Cet audit vise à conduire une stratégie de modernisation des pratiques de dév
 
 Cycle de développement
 
-![Schéma du cycle de développement](Developpement.drawio.png)
+![Schéma du cycle de développement](Developpement.drawio.png "Schéma du cycle de développement")
 
 Les développeurs utilisent une méthodologie agile pour itérer sur les demandes du client.
 Cycle de déploiement
 
-![Schéma du cycle de déploiement](<cycle de déploiement.drawio.png>)
+![Schéma du cycle de déploiement](cycle de déploiement.drawio.png "Schéma du cycle de déploiement")
 
 Les adminsys discutent par email avec les developeurs et le client pour organiser le déploiement du code sur les serveurs idoines.
 Inventaire des technologies
