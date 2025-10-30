@@ -67,10 +67,10 @@ Veille technologique
 
 Lié à	Technologie	Catégorie	Description	URL	Notes	Avantages	Inconvénients	Mise à jour
 
-Debian	Alpine	OS	Alpine Linux est une distribution Linux légère et sécurisée, conçue pour les environnements de production. Elle est basée sur le noyau Linux et utilise le gestionnaire de paquets APK pour gérer les logiciels installés.	https://www.alpinelinux.org/	Pourrait être intéressant pour alléger la taille des images des conteneurs applicatifs.	- Plus « léger » que Debian
+Alpine Linux est une distribution Linux légère et sécurisée, conçue pour les environnements de production. Elle est basée sur le noyau Linux et utilise le gestionnaire de paquets APK pour gérer les logiciels installés.	https://www.alpinelinux.org/	Pourrait être intéressant pour alléger la taille des images des conteneurs applicatifs.	- Plus « léger » que Debian
 - Mieux adapté aux environnements conteneurisés que Debian	- Compatibilité (non basé sur glibc mais musl)	18/04/24
 
-Go	Rust	Langage	Rust est un langage de programmation open source conçu pour la performance et la sécurité. Il vise à offrir une alternative aux langages de programmation système traditionnels tels que C et C++, en fournissant une gestion avancée de la mémoire et une prévention des erreurs courantes telles que les dépassements de tampon.	https://www.rust-lang.org/	Pourrait être intéressant pour optimiser les temps de calcul sur les algorithmes critiques de l’application.	- Plus performant
+Rust est un langage de programmation open source conçu pour la performance et la sécurité. Il vise à offrir une alternative aux langages de programmation système traditionnels tels que C et C++, en fournissant une gestion avancée de la mémoire et une prévention des erreurs courantes telles que les dépassements de tampon.	https://www.rust-lang.org/	Pourrait être intéressant pour optimiser les temps de calcul sur les algorithmes critiques de l’application.	- Plus performant
 - Meilleure compatibilité avec les librairies C/C++	- Courbe d'apprentissage élevé
 - Compilation croisée complexe	18/04/24
 	Jenkins	CI/CD	Jenkins est un outil open source d'intégration continue et de livraison continue. Il permet d'automatiser le processus de développement, de test et de déploiement d'applications, en fournissant une interface web pour la configuration et la gestion des pipelines de développement. 	https://www.jenkins.io/	Pourrait être intéressant pour exécuter les tests unitaires de nos applicatifs de manière automatisée.	N/A	N/A	18/04/24
